@@ -1,9 +1,42 @@
 {
- "기준": "2026-12-01",
+ "기준": "2026-12-02",
  "설명": "갱신되지 않는 일회성 집계는 전부 여기 모은다. 카드 하나가 쇼츠 한 편이다.",
  "채널": "https://www.youtube.com/@data-viz",
  "썸네일주의": "i.ytimg.com 을 참조만 한다. 파일을 저장소에 복사하지 않고, 카드 전체가 영상 링크가 된다.",
  "카드": [
+  {
+   "id": "Tbd9q1GpCFA",
+   "날짜": "2026-12-02",
+   "제목": "리센느, 유튜브 2026 한국 결산 4개 부문 모두",
+   "주장": "유튜브가 12월 01일 발표한 2026년 한국 연말 결산에 리센느가 4개 부문 모두 이름을 올렸습니다.",
+   "수치": "",
+   "링크": "https://www.youtube.com/shorts/Tbd9q1GpCFA",
+   "썸네일": "https://i.ytimg.com/vi/Tbd9q1GpCFA/mqdefault.jpg",
+   "공개예정": false,
+   "공개": true
+  },
+  {
+   "id": "aeWo2sIjfJg",
+   "날짜": "2026-12-02",
+   "제목": "리센느, 4달 연속 1~5위 12월 신인 아이돌 개인 브랜드평판",
+   "주장": "한국기업평판연구소 신인 아이돌 개인 브랜드평판 2026년 12월을 10위부터 하나씩 열었습니다.",
+   "수치": "",
+   "링크": "https://www.youtube.com/shorts/aeWo2sIjfJg",
+   "썸네일": "https://i.ytimg.com/vi/aeWo2sIjfJg/mqdefault.jpg",
+   "공개예정": false,
+   "공개": true
+  },
+  {
+   "id": "pe7GjHfglJk",
+   "날짜": "2026-12-02",
+   "제목": "안원잘부 채팅이 가장 크게 웃은 순간 TOP 30 | 프리미어 15편 채팅 33.9만 건을 세어 봤습니다",
+   "주장": "안원잘부 프리미어 15편의 실시간 채팅 338,817건에서 「ㅋ」를 10초마다 셌습니다.",
+   "수치": "",
+   "링크": "https://www.youtube.com/shorts/pe7GjHfglJk",
+   "썸네일": "https://i.ytimg.com/vi/pe7GjHfglJk/mqdefault.jpg",
+   "공개예정": false,
+   "공개": true
+  },
   {
    "id": "vVWgjxJF2Dk",
    "날짜": "2026-12-01",
