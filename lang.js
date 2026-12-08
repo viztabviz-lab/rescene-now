@@ -876,6 +876,7 @@ Object.assign(STR, {
 "rm.cat.girlsolo":{ko:"걸그룹 개인", en:"Girl group members", ja:"ガールズグループ個人"},
 "rm.cat.girlgroup":{ko:"걸그룹", en:"Girl groups", ja:"ガールズグループ"},
 "rm.cat.idolgroup":{ko:"아이돌그룹", en:"Idol groups", ja:"アイドルグループ"},
+"rm.cat.edu":     {ko:"교육서비스 상장기업", en:"Listed education companies", ja:"教育サービス上場企業"},
 "rm.move":        {ko:(pm,a,m,b)=>`${pm}월 ${a}위 → ${m}월 ${b}위`,
                    en:(pm,a,m,b)=>`${_달이름[pm]} #${a} → ${_달이름[m]} #${b}`,
                    ja:(pm,a,m,b)=>`${pm}月 ${a}位 → ${m}月 ${b}位`},
