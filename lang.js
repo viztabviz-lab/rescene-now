@@ -22,10 +22,11 @@ const 이름표 = {
   "원이": {en:"WONI", ja:"ウォニ"},
   "제나": {en:"ZENA", ja:"ゼナ"},
   "미나미": {en:"MINAMI", ja:"ミナミ"},
-  "리브": {en:"LIV", ja:"リヴ"},
+  "리브": {en:"LIV", ja:"リブ"},   // 공식 채널 태그 #LIV #리브 #リブ (261125)
   "메이": {en:"MAY", ja:"メイ"},
-  // 그룹
-  "리센느": {en:"RESCENE", ja:"RESCENE"},
+  // 그룹 — 일본어는 리센느 공식 채널이 쓰는 표기 「リセンヌ」(261125 지시). 채널 핸들 @RESCENE_official 과
+  // 한국어도 RESCENE 으로 쓰는 채널 이름 자리(tab.res · sv.ch.res)는 그대로 둔다.
+  "리센느": {en:"RESCENE", ja:"リセンヌ"},
   // 채널의 정식 이름은 「안녕하세요원이입니다잘부탁드립니다」다. 줄임말 「안원잘부」로 오는 값도 여기서 편다.
   "안원잘부": {ko:"안녕하세요원이입니다잘부탁드립니다", en:"Annyeonghaseyo WONI-imnida Jalbutakdeurimnida", ja:"アンニョンハセヨ ウォニイムニダ チャルブタットゥリムニダ"},
   "안녕하세요원이입니다잘부탁드립니다": {en:"Annyeonghaseyo WONI-imnida Jalbutakdeurimnida", ja:"アンニョンハセヨ ウォニイムニダ チャルブタットゥリムニダ"},
@@ -107,11 +108,11 @@ const 출처이름 = {
 const STR = {
 
 /* 머리 · 공통 */
-"doc.title":   {ko:"리센느, 지금", en:"RESCENE, Now", ja:"RESCENE、いま"},
+"doc.title":   {ko:"리센느, 지금", en:"RESCENE, Now", ja:"リセンヌ、いま"},
 "doc.desc":    {ko:"리센느(RESCENE)의 유튜브·음원·광고·검색 수치를 매일 모아 보여주는 팬 제작 페이지입니다.",
                 en:"A fan-made data page on RESCENE — YouTube, music charts, ad campaigns and search.",
-                ja:"RESCENE の YouTube・音源・広告・検索をデータで見るファン制作ページです。"},
-"hdr.title1":  {ko:"리센느, ", en:"RESCENE, ", ja:"RESCENE、"},
+                ja:"リセンヌのYouTube・音源・広告・検索をデータで見るファン制作ページです。"},
+"hdr.title1":  {ko:"리센느, ", en:"RESCENE, ", ja:"リセンヌ、"},
 "hdr.title2":  {ko:"지금", en:"Now", ja:"いま"},
 "hdr.tagline": {ko:"리마인 야호!", en:"Rimine, yaho!", ja:"リマイン やっほー！"},
 /* 방문 수 — 머리에는 숫자만, 언제부터 센 값인지는 꼬리말에 적는다.
@@ -132,12 +133,12 @@ const STR = {
 
 "split":       {ko:"두 채널 공통 · 리센느라는 그룹",
                 en:"Common to both channels · RESCENE the group",
-                ja:"両チャンネル共通・グループとしてのRESCENE"},
+                ja:"両チャンネル共通・グループとしてのリセンヌ"},
 
 /* 00 게이지 카드 */
 "s0.anw":      {ko:"안녕하세요원이입니다잘부탁드립니다", en:"Annyeonghaseyo WONI-imnida Jalbutakdeurimnida", ja:"アンニョンハセヨ ウォニイムニダ チャルブタットゥリムニダ"},
 "s0.anw.sub":  {ko:"원이 웹예능", en:"WONI's web show", ja:"ウォニのウェブ番組"},
-"s0.res":      {ko:"리센느 공식 채널", en:"RESCENE official", ja:"RESCENE 公式"},
+"s0.res":      {ko:"리센느 공식 채널", en:"RESCENE official", ja:"リセンヌ公式"},
 "s0.res.sub":  {ko:"THE MUZE", en:"THE MUZE", ja:"THE MUZE"},
 "s0.done":     {ko:(d,g)=>`${d} ${g} 돌파 · 걸그룹 클럽 안으로`,
                 en:(d,g)=>`Passed ${g} on ${d} · into the girl-group club`,
@@ -227,7 +228,7 @@ const STR = {
 "md.eye":      {ko:"멜론 일간차트", en:"Melon daily chart", ja:"Melon デイリーチャート"},
 "md.h":        {ko:(d,n)=>`${d} 멜론 일간 TOP100에 리센느 ${n}곡`,
                 en:(d,n)=>`${n} RESCENE songs in Melon's daily Top 100 (${d})`,
-                ja:(d,n)=>`${d} Melon デイリーTOP100にRESCENEが${n}曲`},
+                ja:(d,n)=>`${d} Melon デイリーTOP100にリセンヌが${n}曲`},
 "md.sub":      {ko:(s,r,t10,t30)=>`가장 높은 곡은 ${s} ${r}위다. TOP10 안에 ${t10}곡, 30위 안에 ${t30}곡이 있다. 오른쪽 띠는 1~100위 자리이고, 옅은 점은 지난 날 순위다.`,
                 en:(s,r,t10,t30)=>`Highest is ${s} at No. ${r}. ${t10} in the Top 10, ${t30} in the Top 30. The strip shows positions 1–100; faint dots are earlier days.`,
                 ja:(s,r,t10,t30)=>`最も高いのは ${s} の${r}位。TOP10に${t10}曲、30位以内に${t30}曲。右の帯は1〜100位の位置で、薄い点は過去の日の順位だ。`},
@@ -244,7 +245,7 @@ const STR = {
 "sm.eye":      {ko:"멜론 주간차트", en:"Melon weekly chart", ja:"Melon 週間チャート"},
 "sm.h":        {ko:"주간 TOP20 안에 리센느가 5곡",
                 en:"5 RESCENE songs in the weekly Top 20",
-                ja:"週間TOP20にRESCENEが5曲"},
+                ja:"週間TOP20にリセンヌが5曲"},
 "sm.sub":      {ko:"재생을 누르면 지난 12주가 한 주씩 흐른다. 슬라이더로 아무 주나 잡을 수 있고, 선 위에 마우스를 올리면 그 주 20곡 순위가 다 나온다. 「표로 보기」에 12주 원표가 있다.",
                 en:"Press play to run through the last 12 weeks one week at a time. Drag the slider to any week, or hover a line to see all 20 ranks for that week. 「표로 보기」 opens the full 12-week table. The chart itself is in Korean.",
                 ja:"再生を押すと過去12週が1週ずつ流れる。スライダーで任意の週に移動でき、線にカーソルを合わせるとその週の20曲の順位が出る。「표로 보기」で12週の原表が開く。チャート内の表記は韓国語のままだ。"},
@@ -449,12 +450,12 @@ const STR = {
 /* 컷(10 · 11 …)과 인원은 reputation.json 에서 온다 — 문장에 박아 두면 달이 바뀔 때 조용히 틀린다 */
 "s5.h":        {ko:(컷,n)=>`TOP ${컷} 안에 리센느가 ${n}명`,
                 en:(컷,n)=>`${n} of the TOP ${컷} are RESCENE`,
-                ja:(컷,n)=>`TOP${컷}のうち${n}人がRESCENE`},
-"s5.lg.res":   {ko:"리센느", en:"RESCENE", ja:"RESCENE"},
+                ja:(컷,n)=>`TOP${컷}のうち${n}人がリセンヌ`},
+"s5.lg.res":   {ko:"리센느", en:"RESCENE", ja:"リセンヌ"},
 "s5.lg.other": {ko:"그 외", en:"others", ja:"その他"},
 "s5.sub":      {ko:(base,idx,컷,n)=>`${base} ${idx}. 리센느는 5인조이니 TOP ${컷} 안의 리센느 ${n}명이 곧 멤버 전원이다.`,
                 en:(base,idx,컷,n)=>`${base}, ${idx}. RESCENE is a five-piece, so the ${n} RESCENE members in the TOP ${컷} are the whole group.`,
-                ja:(base,idx,컷,n)=>`${base} ${idx}。RESCENEは5人組なので、TOP${컷}に入る ${n}人はメンバー全員ということになります。`},
+                ja:(base,idx,컷,n)=>`${base} ${idx}。リセンヌは5人組なので、TOP${컷}に入る ${n}人はメンバー全員ということになります。`},
 "s5.index":    {ko:null, en:"member brand reputation index", ja:"個人ブランド評判指数"},
 "s5.foot":     {ko:(note,idx,man,org,cut)=>`<b>${note}</b> 지수 ${idx}를 「언급 ${man} 건」으로 읽으면 안 된다. ${cut}${org} 발표이고 원표는 brikorea 에 있다. 매월 발표라 자동으로 갱신되지 않는다.`,
                 en:(note,idx,man,org,cut)=>`<b>${note}</b> An index of ${idx} must not be read as "${man} mentions". ${cut}Published by ${org}; the source table lives at brikorea. It is released monthly and does not update automatically.`,
@@ -468,8 +469,8 @@ const STR = {
 
 /* 06 걸그룹 100만 클럽 */
 "s6.eye":      {ko:"걸그룹 100만 클럽", en:"Girl-group 1M club", ja:"ガールグループ100万クラブ"},
-"s6.h.in":     {ko:(n,r)=>`${n}팀, 리센느가 ${r}번째`, en:(n,r)=>`${n} groups — RESCENE is #${r}`, ja:(n,r)=>`${n}組、RESCENEは ${r}番目`},
-"s6.h.out":    {ko:(n,r)=>`${n}팀, 리센느는 ${r}번째`, en:(n,r)=>`${n} groups — RESCENE would be #${r}`, ja:(n,r)=>`${n}組、RESCENEは ${r}番目`},
+"s6.h.in":     {ko:(n,r)=>`${n}팀, 리센느가 ${r}번째`, en:(n,r)=>`${n} groups — RESCENE is #${r}`, ja:(n,r)=>`${n}組、リセンヌは ${r}番目`},
+"s6.h.out":    {ko:(n,r)=>`${n}팀, 리센느는 ${r}번째`, en:(n,r)=>`${n} groups — RESCENE would be #${r}`, ja:(n,r)=>`${n}組、リセンヌは ${r}番目`},
 "s6.sub":      {ko:(t,l,r,x)=>`걸그룹 유튜브 공식 채널 중 구독자 100만 이상. 1위 ${t}과 ${r}위 ${l}은 ${x}배 차이라 같은 축의 막대로 그리지 않는다.`,
                 en:(t,l,r,x)=>`Girl-group official YouTube channels with a million or more subscribers. #1 at ${t} and #${r} at ${l} are ${x}× apart, so we do not draw them as bars on one axis.`,
                 ja:(t,l,r,x)=>`登録者100万人以上のガールグループ公式YouTubeチャンネルです。1位の ${t} と ${r}位の ${l} は ${x}倍差なので、同じ軸の棒では描いていません。`},
@@ -549,7 +550,7 @@ const STR = {
                 ja:d=>`両チャンネルの登録者数は <b>${d}</b> の同じ時刻に測りました。`},
 "ft.gap":      {ko:(a,b,m)=>`리센느 공식은 <b>${a}</b>, 안녕하세요원이입니다잘부탁드립니다 는 <b>${b}</b> 기준이라 이틀 차이가 난다 — ${m}배라는 값도 그만큼 어림이다. 자동 갱신이 붙으면 같은 시각으로 맞춰진다.`,
                 en:(a,b,m)=>`The official channel is as of <b>${a}</b> and the other as of <b>${b}</b> — two days apart, so the ${m}× figure is that approximate. Once automatic collection covers both they will line up.`,
-                ja:(a,b,m)=>`RESCENE公式は <b>${a}</b>、もう一方は <b>${b}</b> 基準で2日ずれています — ${m}倍という値もその分だけ概算です。自動更新が付けば同じ時刻に揃います。`},
+                ja:(a,b,m)=>`リセンヌ公式は <b>${a}</b>、もう一方は <b>${b}</b> 基準で2日ずれています — ${m}倍という値もその分だけ概算です。自動更新が付けば同じ時刻に揃います。`},
 "ft.visits":   {ko:(d,v)=>`${d} 부터 GoatCounter 로 셌다. ${v ? "앞의 <b>방문자</b>는 사람 수, 뒤의 <b>조회</b>는 화면을 연 횟수다 — 한 사람이 여러 번 열면 조회만 는다." : "<b>방문자</b>는 화면을 연 횟수가 아니라 사람 수다 — 한 사람이 여러 번 열어도 한 번만 센다."} 그 전 기록은 어디에도 남아 있지 않다. 쿠키를 쓰지 않고 개인을 알아보지 않으며, 그래서 같은 사람이 다른 날 다시 오면 방문자로 다시 센다. 광고·추적 차단기를 켠 브라우저에서는 세지 못하므로 실제보다 적게 나온다.`,
                 en:(d,v)=>`Counted with GoatCounter since ${d}. ${v ? "<b>Visitors</b> is people; <b>views</b> is how many times the page was opened — one person opening it twice adds to views only." : "<b>Visitors</b> counts people, not page opens — one person opening it several times counts once."} Nothing from before that was ever recorded. It uses no cookies and identifies no one, so the same person returning on another day counts as a visitor again. Browsers with ad or tracker blocking are not counted, so the real number is higher.`,
                 ja:(d,v)=>`${d} から GoatCounter で数えています。${v ? "前の<b>訪問者</b>は人数、後ろの<b>閲覧</b>はページを開いた回数です — 同じ人が何度も開くと閲覧だけ増えます。" : "<b>訪問者</b>は開いた回数ではなく人数です — 同じ人が何度開いても1回と数えます。"}それ以前の記録はどこにも残っていません。Cookie を使わず個人を特定しないため、同じ人が別の日に再訪すると訪問者として再度数えられます。広告・トラッカーブロッカーを使うブラウザでは数えられないため、実際より少なく出ます。`},
@@ -557,7 +558,7 @@ const STR = {
 "ft.madelink": {ko:"유튜브 @data-viz", en:"YouTube @data-viz", ja:"YouTube @data-viz"},
 "ft.disc":     {ko:" · 리센느와 소속사·제작사와 아무 관계가 없는 팬 제작 페이지다.",
                 en:" · A fan-made page with no connection to RESCENE, their agency or the production company.",
-                ja:" · RESCENE および所属事務所・制作会社とは一切関係のないファン制作ページです。"},
+                ja:" · リセンヌおよび所属事務所・制作会社とは一切関係のないファン制作ページです。"},
 
 /* 오류 */
 "err.h":       {ko:"데이터를 불러오지 못했다.", en:"Could not load the data.", ja:"データを読み込めませんでした。"},
@@ -815,7 +816,7 @@ Object.assign(STR, {
 "ad.eye":         {ko:"광고 내역", en:"Ad campaigns", ja:"広告一覧"},
 "ad.h":           {ko:n=>`리센느가 모델인 브랜드 ${n}곳`,
                    en:n=>`${n} brands with RESCENE as their model`,
-                   ja:n=>`RESCENEがモデルのブランド ${n}社`},
+                   ja:n=>`リセンヌがモデルのブランド ${n}社`},
 "ad.h.mem":       {ko:(m,n)=>`${m}가 나온 광고 ${n}곳`,
                    en:(m,n)=>`${n} campaigns featuring ${m}`,
                    ja:(m,n)=>`${m}が出た広告 ${n}社`},
@@ -824,8 +825,8 @@ Object.assign(STR, {
                    ja:v=>`ブランド公式YouTubeの広告動画 ${v}本を集めました。サムネイルで動画へ、下のボタンでブランドチャンネルと公式商品ページへ移動します。`},
 "ad.filter.aria": {ko:"멤버로 고르기", en:"Filter by member", ja:"メンバーで絞り込む"},
 "ad.all":         {ko:"전체", en:"All", ja:"すべて"},
-"ad.mem.all":     {ko:"리센느 전원", en:"All of RESCENE", ja:"RESCENE全員"},
-"ad.mem.unk":     {ko:"리센느 · 멤버 미확인", en:"RESCENE · members unconfirmed", ja:"RESCENE・メンバー未確認"},
+"ad.mem.all":     {ko:"리센느 전원", en:"All of RESCENE", ja:"リセンヌ全員"},
+"ad.mem.unk":     {ko:"리센느 · 멤버 미확인", en:"RESCENE · members unconfirmed", ja:"リセンヌ・メンバー未確認"},
 "ad.vids":        {ko:n=>`광고 영상 ${n}편`, en:n=>`${n} ad videos`, ja:n=>`広告動画 ${n}本`},
 "ad.vid1":        {ko:"광고 영상", en:"Ad video", ja:"広告動画"},
 "ad.ch":          {ko:"유튜브 채널", en:"YouTube channel", ja:"YouTubeチャンネル"},
@@ -867,7 +868,7 @@ const _달이름 = ["","Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oc
 Object.assign(STR, {
 "rm.sub":         {ko:(base,n)=>`${base}에 발표된 표 ${n}개에서 리센느와 리센느가 모델인 브랜드의 자리다. 줄을 누르면 발표 기사로 간다.`,
                    en:(base,n)=>`Where RESCENE and the brands it models for stand in ${n} tables published for ${base}. Each row opens the announcement.`,
-                   ja:(base,n)=>`${base.replace("년 ","年").replace("월","月")}に発表された${n}つの表での、RESCENEとRESCENEがモデルを務めるブランドの順位です。行を押すと発表記事が開きます。`},
+                   ja:(base,n)=>`${base.replace("년 ","年").replace("월","月")}に発表された${n}つの表での、リセンヌとリセンヌがモデルを務めるブランドの順位です。行を押すと発表記事が開きます。`},
 "rm.cat.newgroup":{ko:"신인 아이돌그룹", en:"Rookie idol groups", ja:"新人アイドルグループ"},
 "rm.cat.newsolo": {ko:"신인 아이돌 개인", en:"Rookie idols (individual)", ja:"新人アイドル個人"},
 "rm.cat.admodel": {ko:"광고모델", en:"Advertising models", ja:"広告モデル"},
@@ -880,8 +881,8 @@ Object.assign(STR, {
 "rm.move":        {ko:(pm,a,m,b)=>`${pm}월 ${a}위 → ${m}월 ${b}위`,
                    en:(pm,a,m,b)=>`${_달이름[pm]} #${a} → ${_달이름[m]} #${b}`,
                    ja:(pm,a,m,b)=>`${pm}月 ${a}位 → ${m}月 ${b}位`},
-"rm.model":       {ko:"리센느가 모델인 브랜드", en:"a brand RESCENE models for", ja:"RESCENEがモデルのブランド"},
-"rm.all":         {ko:n=>`1~${n}위가 모두 리센느`, en:n=>`#1 to #${n} are all RESCENE`, ja:n=>`1〜${n}位がすべてRESCENE`},
+"rm.model":       {ko:"리센느가 모델인 브랜드", en:"a brand RESCENE models for", ja:"リセンヌがモデルのブランド"},
+"rm.all":         {ko:n=>`1~${n}위가 모두 리센느`, en:n=>`#1 to #${n} are all RESCENE`, ja:n=>`1〜${n}位がすべてリセンヌ`},
 "rm.date":        {ko:(m,d)=>`${m}/${d} 발표`, en:(m,d)=>`published ${m}/${d}`, ja:(m,d)=>`${m}/${d} 発表`},
 "rm.foot":        {ko:"오른쪽 숫자는 그 표의 브랜드평판지수다. <b>표마다 따로 매긴 값이라 표끼리 견줄 수 없고</b>, 단위도 없다. 한국기업평판연구소 발표.",
                    en:"The number on the right is that table's brand reputation index. <b>Each table is scored on its own, so the values cannot be compared across tables</b>, and they have no unit. Published by the Korea Institute of Corporate Reputation.",
@@ -913,8 +914,8 @@ Object.assign(이름표, {
 });
 Object.assign(STR, {
 "sc.eye":    {ko:"도시 브랜드평판", en:"City brand reputation", ja:"都市ブランド評判"},
-"sc.h.all":  {ko:(k,n)=>`리센느 고향 ${k}곳, 모두 ${n}위 안`, en:(k,n)=>`All ${k} RESCENE hometowns are in the top ${n}`, ja:(k,n)=>`RESCENEの故郷${k}か所、すべて${n}位以内`},
-"sc.h.some": {ko:(k,n)=>`리센느 고향 ${k}곳이 ${n}위 안`, en:(k,n)=>`${k} RESCENE hometowns are in the top ${n}`, ja:(k,n)=>`RESCENEの故郷${k}か所が${n}位以内`},
+"sc.h.all":  {ko:(k,n)=>`리센느 고향 ${k}곳, 모두 ${n}위 안`, en:(k,n)=>`All ${k} RESCENE hometowns are in the top ${n}`, ja:(k,n)=>`リセンヌの故郷${k}か所、すべて${n}位以内`},
+"sc.h.some": {ko:(k,n)=>`리센느 고향 ${k}곳이 ${n}위 안`, en:(k,n)=>`${k} RESCENE hometowns are in the top ${n}`, ja:(k,n)=>`リセンヌの故郷${k}か所が${n}位以内`},
 "sc.sub":    {ko:(y,m,n,s,out)=>`${y}년 ${m}월 대한민국 도시 브랜드평판에서 멤버 고향 도시는 ${n}곳 중 ${s}다. ${out}의 고향은 일본이라 이 표에 없다.`,
               en:(y,m,n,s,out)=>`In the ${_달이름[m]} ${y} Korean city brand reputation table, the members' hometowns rank ${s} out of ${n}. ${out}'s hometown is in Japan, so it is not in this table.`,
               ja:(y,m,n,s,out)=>`${y}年${m}月の韓国都市ブランド評判で、メンバーの故郷の都市は${n}か所中 ${s} です。${out}の故郷は日本なのでこの表にはありません。`},
