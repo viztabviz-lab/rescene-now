@@ -2,7 +2,7 @@
 """
 data/*.json 을 다시 채운다. GitHub Actions 가 이 스크립트만 돌린다.
 
-  python -X utf8 scripts/수집.py daily     구독자 2채널 · MV 11편 조회수
+  python -X utf8 scripts/수집.py daily     구독자 2채널 · MV 본편 조회수
   python -X utf8 scripts/수집.py weekly    걸그룹 100만 클럽 44팀 (Actions)
   python -X utf8 scripts/수집.py 주간로컬   구글 트렌드 · playboard 순위 · 지역 (집 IP 에서만 받힌다)
   python -X utf8 scripts/수집.py videos    채널 두 개의 전체 영상 조회수·좋아요

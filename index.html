@@ -707,7 +707,7 @@ footer p{max-width:60ch;margin:0}
 <div class="tabpane" data-tab="music" role="tabpanel" hidden>
 <section id="s4">
     <p class="eyebrow"><b>02</b> <span data-i18n="s4.eye">뮤직비디오</span></p>
-    <h2 data-i18n="s4.h">11편 중 절반이 최근 1년에 나왔다</h2>
+    <h2 id="s4-h"></h2>
     <p class="sub" id="s4-sub"></p>
     <div class="legend">
       <span><i style="background:var(--pink)"></i><span data-i18n="s4.lg.new">최근 1년</span></span>
@@ -1252,8 +1252,13 @@ function 그리기_rank(r){
 /* ─────────────────────────────────────────── 04 MV */
 function 그리기_mv(live){
   const M=live.MV, 최대=Math.max(...M.목록.map(m=>m.조회수));
+  // 제목·설명은 값에서 만든다 — 문장에 「11편 · 절반」을 박아 두었다가 새 MV 가 나와도 그대로 남았다(261208)
+  $("#s4-h").textContent = t("s4.h", M.목록.length, M.최근1년편수, Math.round(M.최근1년비중));
+  const 새것 = [...M.목록].sort((a,b)=> b.공개일.localeCompare(a.공개일))[0];
+  // 공개일을 1일째로 센다 (09.18 공개 → 09.18 = 1일째)
+  const 날째 = Math.round((Date.parse(live.기준) - Date.parse(새것.공개일)) / 864e5) + 1;
   $("#s4-sub").textContent =
-    t("s4.sub", M.목록.length, 만(M.합계), M.최근1년편수, M.최근1년비중);
+    t("s4.sub", M.목록.length, 만(M.합계), 새것.곡, 날째, 새것.순위);
   const c=$("#s4-rows"); c.innerHTML="";
   M.목록.forEach(m=>{
     const a=el("a","row mv"+(m.최근1년?" on":""));

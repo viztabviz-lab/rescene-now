@@ -32,7 +32,7 @@ scripts/수집.py         구독자·조회수·트렌드·순위를 다시 받�
 
 | 파일 | 내용 | 갱신 |
 |---|---|---|
-| `live.json` | 구독자 2채널 · MV 11편 · 일별 90일 | 매일 |
+| `live.json` | 구독자 2채널 · MV 본편 12편 · 일별 90일 | 매일 |
 | `videos.json` | 채널별 전편 조회수·좋아요 (상위만 보관) | 매일 · 09:40 KST |
 | `streams.json` | 라이브 전편 집계 (멤버 판별만 수동) | 매일 · 03:00 KST |
 | `emoticon.json` | 카카오 이모티콘 시즌 1·2 순위 · 대표 그림 · 24종 원본 편 | 매일 (순위·대표 그림만) |
@@ -236,7 +236,7 @@ GoatCounter 로 센다. 무료·오픈소스이고 쿠키를 쓰지 않으며 �
 ## 갱신
 
 ```
-python -X utf8 scripts/수집.py daily     # 구독자 2채널 · MV 11편 조회수
+python -X utf8 scripts/수집.py daily     # 구독자 2채널 · MV 본편 12편 조회수
 python -X utf8 scripts/수집.py weekly    # 구글 트렌드 126주 · playboard 순위
 python -X utf8 scripts/수집.py videos    # 채널 두 개 전편 조회수·좋아요 (10~20분)
 python -X utf8 scripts/수집.py archive   # @data-viz 에 새로 올린 쇼츠를 카드로
