@@ -1,9 +1,75 @@
 {
- "기준": "2026-12-08",
+ "기준": "2026-12-09",
  "설명": "갱신되지 않는 일회성 집계는 전부 여기 모은다. 카드 하나가 쇼츠 한 편이다.",
  "채널": "https://www.youtube.com/@data-viz",
  "썸네일주의": "i.ytimg.com 을 참조만 한다. 파일을 저장소에 복사하지 않고, 카드 전체가 영상 링크가 된다.",
  "카드": [
+  {
+   "id": "ld5jL8e9SGs",
+   "날짜": "2026-12-08",
+   "제목": "리센느 메라디오 라이브, 최고 동접 순간은?",
+   "주장": "2026년 12월 08일 밤 10시 리센느 라이브 「메라디오」 동시 접속을 10~20초마다 369번 쟀습니다.",
+   "수치": "",
+   "링크": "https://www.youtube.com/shorts/ld5jL8e9SGs",
+   "썸네일": "https://i.ytimg.com/vi/ld5jL8e9SGs/mqdefault.jpg",
+   "공개예정": false,
+   "공개": true
+  },
+  {
+   "id": "pFFF0pDYjAg",
+   "날짜": "2026-12-08",
+   "제목": "리센느 AAA 뒤 대만 차트, 사흘 연속 오른 곡은?",
+   "주장": "12월 05~06일 대만 가오슝 AAA2026 무대 뒤, 대만 음원 차트에서 리센느가 오른 것만 날짜별로 모았습니다.",
+   "수치": "",
+   "링크": "https://www.youtube.com/shorts/pFFF0pDYjAg",
+   "썸네일": "https://i.ytimg.com/vi/pFFF0pDYjAg/mqdefault.jpg",
+   "공개예정": false,
+   "공개": true
+  },
+  {
+   "id": "F3NcHpFvQKg",
+   "날짜": "2026-12-08",
+   "제목": "리센느 갤럭시 광고, 어디서 많이 봤나?",
+   "주장": "리센느가 나온 갤럭시 Z 폴드8 광고 9편, 삼성전자 공식 4개 플랫폼에서 본 횟수를 모두 더했습니다.",
+   "수치": "",
+   "링크": "https://www.youtube.com/shorts/F3NcHpFvQKg",
+   "썸네일": "https://i.ytimg.com/vi/F3NcHpFvQKg/mqdefault.jpg",
+   "공개예정": false,
+   "공개": true
+  },
+  {
+   "id": "BadLxoyesf4",
+   "날짜": "2026-12-08",
+   "제목": "리센느 12/08 소식 10개, 마지막 하나는 Love Again 투표",
+   "주장": "12월 08일 리센느(RESCENE) 소식 10개를 한 쪽씩 모았습니다.",
+   "수치": "",
+   "링크": "https://www.youtube.com/shorts/BadLxoyesf4",
+   "썸네일": "https://i.ytimg.com/vi/BadLxoyesf4/mqdefault.jpg",
+   "공개예정": false,
+   "공개": true
+  },
+  {
+   "id": "3g_aTIuu-qk",
+   "날짜": "2026-12-08",
+   "제목": "리센느 메이 입덕 모먼트 TOP 10, 1위는?",
+   "주장": "안원잘부 36편에 달린 팬 댓글 가운데, 분과 초까지 적어 메이를 짚은 댓글을 모아 메이 장면 TOP 10을 꼽았습니다.",
+   "수치": "",
+   "링크": "https://www.youtube.com/shorts/3g_aTIuu-qk",
+   "썸네일": "https://i.ytimg.com/vi/3g_aTIuu-qk/mqdefault.jpg",
+   "공개예정": false,
+   "공개": true
+  },
+  {
+   "id": "kdUnT5GlQi8",
+   "날짜": "2026-12-08",
+   "제목": "안원잘부 700만까지 6.6일, 리센느 재우기 편은 몇 위? 롱폼 최단 Top 10",
+   "주장": "안원잘부 롱폼 39편 중 700만을 넘은 23편을 「700만 조회수까지 걸린 시간」으로 줄 세웠습니다.",
+   "수치": "",
+   "링크": "https://www.youtube.com/shorts/kdUnT5GlQi8",
+   "썸네일": "https://i.ytimg.com/vi/kdUnT5GlQi8/mqdefault.jpg",
+   "공개예정": false,
+   "공개": true
+  },
   {
    "id": "YQGgkBslvhg",
    "날짜": "2026-12-07",
