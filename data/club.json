@@ -1,5 +1,5 @@
 {
- "기준": "2026-11-29",
+ "기준": "2026-12-13",
  "설명": "걸그룹 유튜브 공식 채널 중 구독자 100만 이상. yt-dlp 전수 실측.",
  "기준선": 1000000,
  "총팀수": 44,
@@ -21,19 +21,19 @@
   {
    "순위": 3,
    "그룹": "KATSEYE",
-   "구독자": 16100000,
+   "구독자": 16500000,
    "채널ID": "UCA61H4fWOMHikLcUFKyQUog"
   },
   {
    "순위": 4,
    "그룹": "BABYMONSTER",
-   "구독자": 13700000,
+   "구독자": 13800000,
    "채널ID": "UCqwUnggBBct-AY2lAdI88jQ"
   },
   {
    "순위": 5,
    "그룹": "ITZY",
-   "구독자": 10000000,
+   "구독자": 10100000,
    "채널ID": "UCDhM2k2Cua-JdobAh5moMFg"
   },
   {
@@ -45,31 +45,31 @@
   {
    "순위": 7,
    "그룹": "LE SSERAFIM",
-   "구독자": 9080000,
+   "구독자": 9130000,
    "채널ID": "UCs-QBT4qkj_YiQw1ZntDO3g"
   },
   {
    "순위": 8,
    "그룹": "aespa",
-   "구독자": 9040000,
+   "구독자": 9070000,
    "채널ID": "UC9GtSLeksfK4yuJ_g1lgQbg"
   },
   {
    "순위": 9,
    "그룹": "NewJeans",
-   "구독자": 8740000,
+   "구독자": 8760000,
    "채널ID": "UCMki_UkHb4qSc0qyEcOHHJw"
   },
   {
    "순위": 10,
    "그룹": "ILLIT",
-   "구독자": 7910000,
+   "구독자": 8160000,
    "채널ID": "UCEpFoWeCMCo5z3EvWaz6hQQ"
   },
   {
    "순위": 11,
    "그룹": "MAMAMOO",
-   "구독자": 6830000,
+   "구독자": 6820000,
    "채널ID": "UCuhAUMLzJxlP1W7mEk0_6lA"
   },
   {
@@ -87,25 +87,25 @@
   {
    "순위": 14,
    "그룹": "IVE",
-   "구독자": 5450000,
+   "구독자": 5490000,
    "채널ID": "UC-Fnix71vRP64WXeo0ikd0Q"
   },
   {
    "순위": 15,
    "그룹": "XG",
-   "구독자": 5030000,
+   "구독자": 5040000,
    "채널ID": "UC12HMtO5MYph9dCZZ7yygng"
   },
   {
    "순위": 16,
    "그룹": "NMIXX",
-   "구독자": 4840000,
+   "구독자": 4850000,
    "채널ID": "UCnUAyD4t2LkvW68YrDh7fDg"
   },
   {
    "순위": 17,
    "그룹": "Hearts2Hearts",
-   "구독자": 4540000,
+   "구독자": 4650000,
    "채널ID": "UC7Q3HUnJA3nvjZR2JeMn2Cw"
   },
   {
@@ -117,7 +117,7 @@
   {
    "순위": 19,
    "그룹": "tripleS",
-   "구독자": 2980000,
+   "구독자": 2990000,
    "채널ID": "UCJnL-TBcsYrF2SLs7tmiC8Q"
   },
   {
@@ -147,31 +147,31 @@
   {
    "순위": 24,
    "그룹": "FIFTY FIFTY",
-   "구독자": 2270000,
+   "구독자": 2280000,
    "채널ID": "UCJEER74X9kBenMT_x9iK9Mw"
   },
   {
    "순위": 25,
+   "그룹": "izna",
+   "구독자": 2230000,
+   "채널ID": "UCfbYNlxgLuKJXQZEhkMmaCQ"
+  },
+  {
+   "순위": 26,
    "그룹": "KISS OF LIFE",
    "구독자": 2170000,
    "채널ID": "UCvEEeBssb4XxIfWWIB8IjMw"
   },
   {
-   "순위": 26,
+   "순위": 27,
    "그룹": "4minute",
    "구독자": 2140000,
    "채널ID": "UC_Dm4o5UrbPr2uvM7VPUR6g"
   },
   {
-   "순위": 27,
-   "그룹": "izna",
-   "구독자": 2140000,
-   "채널ID": "UCfbYNlxgLuKJXQZEhkMmaCQ"
-  },
-  {
    "순위": 28,
    "그룹": "EXID",
-   "구독자": 1950000,
+   "구독자": 1940000,
    "채널ID": "UCZDD7mbBlV-Mg-vpI6wQvSA"
   },
   {
@@ -201,7 +201,7 @@
   {
    "순위": 33,
    "그룹": "MEOVV",
-   "구독자": 1740000,
+   "구독자": 1750000,
    "채널ID": "UCowiwt93gqGlNG4k5VDxO-w"
   },
   {
@@ -248,15 +248,15 @@
   },
   {
    "순위": 41,
-   "그룹": "CLC",
-   "구독자": 1080000,
-   "채널ID": "UCnOTemIK0FqCe2FHbr9mWFw"
+   "그룹": "ARTMS",
+   "구독자": 1090000,
+   "채널ID": "UChXC6ok0LaZIpf-50SIFf0Q"
   },
   {
    "순위": 42,
-   "그룹": "ARTMS",
+   "그룹": "CLC",
    "구독자": 1080000,
-   "채널ID": "UChXC6ok0LaZIpf-50SIFf0Q"
+   "채널ID": "UCnOTemIK0FqCe2FHbr9mWFw"
   },
   {
    "순위": 43,
@@ -267,7 +267,7 @@
   {
    "순위": 44,
    "그룹": "MOMOLAND",
-   "구독자": 1020000,
+   "구독자": 1030000,
    "채널ID": "UCfWtQwSgfy3tm0zUt-PWG-g"
   }
  ],
