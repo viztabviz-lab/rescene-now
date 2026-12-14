@@ -1,9 +1,64 @@
 {
- "기준": "2026-12-14",
+ "기준": "2026-12-15",
  "설명": "갱신되지 않는 일회성 집계는 전부 여기 모은다. 카드 하나가 쇼츠 한 편이다.",
  "채널": "https://www.youtube.com/@data-viz",
  "썸네일주의": "i.ytimg.com 을 참조만 한다. 파일을 저장소에 복사하지 않고, 카드 전체가 영상 링크가 된다.",
  "카드": [
+  {
+   "id": "p1IjfC16oUI",
+   "날짜": "2026-12-14",
+   "제목": "리센느 5명, 일본 엘르의 한 줄 평은? 미나미는 무엇에 비유했을까",
+   "주장": "일본 패션지 엘르(ELLE JAPAN)가 2026년 12월 14일 리센느(RESCENE) 기사를 냈습니다.",
+   "수치": "",
+   "링크": "https://www.youtube.com/shorts/p1IjfC16oUI",
+   "썸네일": "https://i.ytimg.com/vi/p1IjfC16oUI/mqdefault.jpg",
+   "공개예정": false,
+   "공개": true
+  },
+  {
+   "id": "SkjjSyXViRY",
+   "날짜": "2026-12-14",
+   "제목": "안원잘부 6억 뷰, 1위 영상은? | 롱폼 40편과 쇼츠 86편을 전부 세어 봤습니다",
+   "주장": "안원잘부 채널 조회수가 6억 회를 넘었습니다.",
+   "수치": "",
+   "링크": "https://www.youtube.com/shorts/SkjjSyXViRY",
+   "썸네일": "https://i.ytimg.com/vi/SkjjSyXViRY/mqdefault.jpg",
+   "공개예정": false,
+   "공개": true
+  },
+  {
+   "id": "NWn2cnf-2t8",
+   "날짜": "2026-12-14",
+   "제목": "리센느 12/14 소식 10개, 콘서트가 추가된 도시 3곳은?",
+   "주장": "12월 14일 리센느(RESCENE) 소식 10개를 한 쪽씩 모았습니다.",
+   "수치": "",
+   "링크": "https://www.youtube.com/shorts/NWn2cnf-2t8",
+   "썸네일": "https://i.ytimg.com/vi/NWn2cnf-2t8/mqdefault.jpg",
+   "공개예정": false,
+   "공개": true
+  },
+  {
+   "id": "u4Jq0O64-ZE",
+   "날짜": "2026-12-14",
+   "제목": "리센느 모델 우리은행 502.6만, 12월 은행 브랜드평판 몇 위?",
+   "주장": "한국기업평판연구소 「은행 브랜드평판」 2026년 12월 결과입니다.",
+   "수치": "",
+   "링크": "https://www.youtube.com/shorts/u4Jq0O64-ZE",
+   "썸네일": "https://i.ytimg.com/vi/u4Jq0O64-ZE/mqdefault.jpg",
+   "공개예정": false,
+   "공개": true
+  },
+  {
+   "id": "48KwjzXMh1s",
+   "날짜": "2026-12-14",
+   "제목": "리센느 이번 주 일정 11개, 향수 팝업부터 데뷔 1000일까지",
+   "주장": "리센느의 이번 주 일정을 날짜 순으로 정리했습니다.",
+   "수치": "",
+   "링크": "https://www.youtube.com/shorts/48KwjzXMh1s",
+   "썸네일": "https://i.ytimg.com/vi/48KwjzXMh1s/mqdefault.jpg",
+   "공개예정": false,
+   "공개": true
+  },
   {
    "id": "1Ja0km2r04s",
    "날짜": "2026-12-13",
