@@ -1,9 +1,31 @@
 {
- "기준": "2026-12-19",
+ "기준": "2026-12-20",
  "설명": "갱신되지 않는 일회성 집계는 전부 여기 모은다. 카드 하나가 쇼츠 한 편이다.",
  "채널": "https://www.youtube.com/@data-viz",
  "썸네일주의": "i.ytimg.com 을 참조만 한다. 파일을 저장소에 복사하지 않고, 카드 전체가 영상 링크가 된다.",
  "카드": [
+  {
+   "id": "FswOZFezhkY",
+   "날짜": "2026-12-20",
+   "제목": "리센느 데뷔 1000일, 깃털 1000개로 날개를 달다",
+   "주장": "리센느 데뷔 1000일 기념 하루에 깃털 1개씩, 1000일이면 깃털 1000개.",
+   "수치": "",
+   "링크": "https://www.youtube.com/shorts/FswOZFezhkY",
+   "썸네일": "https://i.ytimg.com/vi/FswOZFezhkY/mqdefault.jpg",
+   "공개예정": false,
+   "공개": true
+  },
+  {
+   "id": "6yvrsaHunxg",
+   "날짜": "2026-12-19",
+   "제목": "리센느 12/19 소식 7개, 12월 20일은 무슨 날?",
+   "주장": "12월 19일 리센느(RESCENE) 소식 7개를 한 쪽씩 모았습니다.",
+   "수치": "",
+   "링크": "https://www.youtube.com/shorts/6yvrsaHunxg",
+   "썸네일": "https://i.ytimg.com/vi/6yvrsaHunxg/mqdefault.jpg",
+   "공개예정": false,
+   "공개": true
+  },
   {
    "id": "PFc_xRWgp1s",
    "날짜": "2026-12-19",
