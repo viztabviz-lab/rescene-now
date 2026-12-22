@@ -1,9 +1,42 @@
 {
- "기준": "2026-12-22",
+ "기준": "2026-12-23",
  "설명": "갱신되지 않는 일회성 집계는 전부 여기 모은다. 카드 하나가 쇼츠 한 편이다.",
  "채널": "https://www.youtube.com/@data-viz",
  "썸네일주의": "i.ytimg.com 을 참조만 한다. 파일을 저장소에 복사하지 않고, 카드 전체가 영상 링크가 된다.",
  "카드": [
+  {
+   "id": "Ne9FAHDgFUw",
+   "날짜": "2026-12-22",
+   "제목": "핑클 '화이트' 리센느 미나미도 부르다, 원곡부터 발매 순서대로",
+   "주장": "12월 22일 KBS 리무진서비스에서 리센느(RESCENE) 미나미가 부른 핑클 「화이트」를 원곡부터 발매 순서대로 모았습니다.",
+   "수치": "",
+   "링크": "https://www.youtube.com/shorts/Ne9FAHDgFUw",
+   "썸네일": "https://i.ytimg.com/vi/Ne9FAHDgFUw/mqdefault.jpg",
+   "공개예정": false,
+   "공개": true
+  },
+  {
+   "id": "ico6A9Pb_d8",
+   "날짜": "2026-12-22",
+   "제목": "리센느 12/22 소식 9개, 마지막은 할리우드 리포터",
+   "주장": "12월 22일 리센느(RESCENE) 소식 9개를 한 쪽씩 모았습니다.",
+   "수치": "",
+   "링크": "https://www.youtube.com/shorts/ico6A9Pb_d8",
+   "썸네일": "https://i.ytimg.com/vi/ico6A9Pb_d8/mqdefault.jpg",
+   "공개예정": false,
+   "공개": true
+  },
+  {
+   "id": "Y9aL5LONQFU",
+   "날짜": "2026-12-22",
+   "제목": "리센느 원이는 몇 개월 연속? 걸그룹 개인 평판 1위",
+   "주장": "한국기업평판연구소 「걸그룹 개인 브랜드평판」에서 1위가 이어진 기록을 2개월부터 6개월까지 모았습니다.",
+   "수치": "",
+   "링크": "https://www.youtube.com/shorts/Y9aL5LONQFU",
+   "썸네일": "https://i.ytimg.com/vi/Y9aL5LONQFU/mqdefault.jpg",
+   "공개예정": false,
+   "공개": true
+  },
   {
    "id": "jCc1MZGyGaA",
    "날짜": "2026-12-21",
