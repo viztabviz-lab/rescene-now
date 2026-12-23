@@ -1,9 +1,31 @@
 {
- "기준": "2026-12-23",
+ "기준": "2026-12-24",
  "설명": "갱신되지 않는 일회성 집계는 전부 여기 모은다. 카드 하나가 쇼츠 한 편이다.",
  "채널": "https://www.youtube.com/@data-viz",
  "썸네일주의": "i.ytimg.com 을 참조만 한다. 파일을 저장소에 복사하지 않고, 카드 전체가 영상 링크가 된다.",
  "카드": [
+  {
+   "id": "BZtayy9p0Wc",
+   "날짜": "2026-12-23",
+   "제목": "리센느 12/23 소식 6개, 마지막은 「With」 조회수",
+   "주장": "12월 23일 리센느(RESCENE) 소식 6개를 한 쪽씩 모았습니다.",
+   "수치": "",
+   "링크": "https://www.youtube.com/shorts/BZtayy9p0Wc",
+   "썸네일": "https://i.ytimg.com/vi/BZtayy9p0Wc/mqdefault.jpg",
+   "공개예정": false,
+   "공개": true
+  },
+  {
+   "id": "Me6zqPT1Z6c",
+   "날짜": "2026-12-23",
+   "제목": "안원잘부 피디니무, 존박 채널에서 투잡?",
+   "주장": "존이냐박이냐 12월 22일 영상에 카메라를 든 피디님으로 나온 안원잘부 피디니무.",
+   "수치": "",
+   "링크": "https://www.youtube.com/shorts/Me6zqPT1Z6c",
+   "썸네일": "https://i.ytimg.com/vi/Me6zqPT1Z6c/mqdefault.jpg",
+   "공개예정": false,
+   "공개": true
+  },
   {
    "id": "nvuDC3cRjnM",
    "날짜": "2026-12-23",
