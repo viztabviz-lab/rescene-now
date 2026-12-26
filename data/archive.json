@@ -1,9 +1,53 @@
 {
- "기준": "2026-12-26",
+ "기준": "2026-12-27",
  "설명": "갱신되지 않는 일회성 집계는 전부 여기 모은다. 카드 하나가 쇼츠 한 편이다.",
  "채널": "https://www.youtube.com/@data-viz",
  "썸네일주의": "i.ytimg.com 을 참조만 한다. 파일을 저장소에 복사하지 않고, 카드 전체가 영상 링크가 된다.",
  "카드": [
+  {
+   "id": "fUlw9RMUk1I",
+   "날짜": "2026-12-27",
+   "제목": "리센느 원이·미나미 시상부터 LOVE ATTACK·With 공연까지, KBS 연예대상",
+   "주장": "2026 KBS 연예대상에서 시상과 축하 공연을 모두 한 리센느(RESCENE)의 장면을 모았습니다.",
+   "수치": "",
+   "링크": "https://www.youtube.com/shorts/fUlw9RMUk1I",
+   "썸네일": "https://i.ytimg.com/vi/fUlw9RMUk1I/mqdefault.jpg",
+   "공개예정": false,
+   "공개": true
+  },
+  {
+   "id": "xpud5PJX7Ck",
+   "날짜": "2026-12-26",
+   "제목": "리센느 12/26 소식 6개, 마지막은 KBS 연예대상",
+   "주장": "12월 26일 리센느(RESCENE) 소식 6개를 한 쪽씩 모았습니다.",
+   "수치": "",
+   "링크": "https://www.youtube.com/shorts/xpud5PJX7Ck",
+   "썸네일": "https://i.ytimg.com/vi/xpud5PJX7Ck/mqdefault.jpg",
+   "공개예정": false,
+   "공개": true
+  },
+  {
+   "id": "cKyVyzPqNns",
+   "날짜": "2026-12-26",
+   "제목": "리센느 미나미 찾은 야노시호 「미나미야호!」 KBS 연예대상 포토월",
+   "주장": "리센느(RESCENE)의 2026 KBS 연예대상 포토월을 3개 장면으로 모았습니다.",
+   "수치": "",
+   "링크": "https://www.youtube.com/shorts/cKyVyzPqNns",
+   "썸네일": "https://i.ytimg.com/vi/cKyVyzPqNns/mqdefault.jpg",
+   "공개예정": false,
+   "공개": true
+  },
+  {
+   "id": "eEGx9wludWc",
+   "날짜": "2026-12-26",
+   "제목": "리센느 미나미 댓글에 17배 자주 나온 말은? 팬 댓글 26만 개 연관어 지도",
+   "주장": "리센느 관련 유튜브 영상 댓글 262,664개(같은 글 중복 제거)에서 미나미를 언급한 댓글 15,889개를 골라, 다른 댓글보다 유독 자주 나오는 말을 찾았…",
+   "수치": "",
+   "링크": "https://www.youtube.com/shorts/eEGx9wludWc",
+   "썸네일": "https://i.ytimg.com/vi/eEGx9wludWc/mqdefault.jpg",
+   "공개예정": false,
+   "공개": true
+  },
   {
    "id": "SoUue12j6fA",
    "날짜": "2026-12-26",
