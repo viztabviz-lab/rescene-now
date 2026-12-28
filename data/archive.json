@@ -1,9 +1,42 @@
 {
- "기준": "2026-12-28",
+ "기준": "2026-12-29",
  "설명": "갱신되지 않는 일회성 집계는 전부 여기 모은다. 카드 하나가 쇼츠 한 편이다.",
  "채널": "https://www.youtube.com/@data-viz",
  "썸네일주의": "i.ytimg.com 을 참조만 한다. 파일을 저장소에 복사하지 않고, 카드 전체가 영상 링크가 된다.",
  "카드": [
+  {
+   "id": "lCB6XxuryDQ",
+   "날짜": "2026-12-28",
+   "제목": "리센느 12/28 소식 8개, 마지막은 IZM 올해의 아티스트",
+   "주장": "12월 28일 리센느(RESCENE) 소식 8개를 한 쪽씩 모았습니다.",
+   "수치": "",
+   "링크": "https://www.youtube.com/shorts/lCB6XxuryDQ",
+   "썸네일": "https://i.ytimg.com/vi/lCB6XxuryDQ/mqdefault.jpg",
+   "공개예정": false,
+   "공개": true
+  },
+  {
+   "id": "ceNdmGUO3-Q",
+   "날짜": "2026-12-28",
+   "제목": "리센느 2026 연말 결산 ④ | 31위에서 1위까지, 브랜드평판에 무슨 일이",
+   "주장": "리센느 2026 연말 결산 ④ | 31위에서 1위까지, 브랜드평판에 무슨 일이",
+   "수치": "",
+   "링크": "https://www.youtube.com/shorts/ceNdmGUO3-Q",
+   "썸네일": "https://i.ytimg.com/vi/ceNdmGUO3-Q/mqdefault.jpg",
+   "공개예정": false,
+   "공개": true
+  },
+  {
+   "id": "5l5-CD3IYas",
+   "날짜": "2026-12-28",
+   "제목": "리센느 이번 주 일정, 1월 3일은 놓치면 안 될 마감",
+   "주장": "리센느(RESCENE)의 12월 29일부터 01월 03일까지 일정을 하나씩 모았습니다.",
+   "수치": "",
+   "링크": "https://www.youtube.com/shorts/5l5-CD3IYas",
+   "썸네일": "https://i.ytimg.com/vi/5l5-CD3IYas/mqdefault.jpg",
+   "공개예정": false,
+   "공개": true
+  },
   {
    "id": "vqyNPZXzXJA",
    "날짜": "2026-12-27",
