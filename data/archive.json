@@ -1,9 +1,31 @@
 {
- "기준": "2027-01-01",
+ "기준": "2027-01-02",
  "설명": "갱신되지 않는 일회성 집계는 전부 여기 모은다. 카드 하나가 쇼츠 한 편이다.",
  "채널": "https://www.youtube.com/@data-viz",
  "썸네일주의": "i.ytimg.com 을 참조만 한다. 파일을 저장소에 복사하지 않고, 카드 전체가 영상 링크가 된다.",
  "카드": [
+  {
+   "id": "nVfuix673Ec",
+   "날짜": "2027-01-01",
+   "제목": "리센느 Galaxy Z Fold8 홍보 효과 톡톡! 가요대전·연예대상·가요대제전 5장면",
+   "주장": "※ 광고 아님 자발적 홍보임.",
+   "수치": "",
+   "링크": "https://www.youtube.com/shorts/nVfuix673Ec",
+   "썸네일": "https://i.ytimg.com/vi/nVfuix673Ec/mqdefault.jpg",
+   "공개예정": false,
+   "공개": true
+  },
+  {
+   "id": "swDURXMZlHo",
+   "날짜": "2027-01-01",
+   "제목": "리센느 1/1 소식 8개, 메이·제나 20살 첫날부터 모닝와이드까지",
+   "주장": "2027년 1월 1일 리센느(RESCENE) 소식 8개를 한 쪽씩 모았습니다.",
+   "수치": "",
+   "링크": "https://www.youtube.com/shorts/swDURXMZlHo",
+   "썸네일": "https://i.ytimg.com/vi/swDURXMZlHo/mqdefault.jpg",
+   "공개예정": false,
+   "공개": true
+  },
   {
    "id": "80ihyaEwVuA",
    "날짜": "2027-01-01",
